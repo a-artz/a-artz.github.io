@@ -1,0 +1,94 @@
+{
+  "version": "0.4.3",
+  "directionOrder": [
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW",
+    "N",
+    "NE"
+  ],
+  "renderSettings": {
+    "punk": {
+      "cell": 48,
+      "frames": 6,
+      "fps": 8,
+      "pivotX": 24,
+      "pivotY": 42,
+      "size": 36,
+      "yOffset": 8,
+      "markerY": -25,
+      "hover": false
+    },
+    "brute": {
+      "cell": 64,
+      "frames": 6,
+      "fps": 6,
+      "pivotX": 32,
+      "pivotY": 58,
+      "size": 48,
+      "yOffset": 11,
+      "markerY": -32,
+      "hover": false
+    },
+    "hunter": {
+      "cell": 48,
+      "frames": 6,
+      "fps": 12,
+      "pivotX": 24,
+      "pivotY": 42,
+      "size": 36,
+      "yOffset": 8,
+      "markerY": -25,
+      "hover": false
+    },
+    "gunner": {
+      "cell": 48,
+      "frames": 6,
+      "fps": 8,
+      "pivotX": 24,
+      "pivotY": 42,
+      "size": 36,
+      "yOffset": 8,
+      "markerY": -25,
+      "hover": false
+    },
+    "drone": {
+      "cell": 48,
+      "frames": 4,
+      "fps": 10,
+      "pivotX": 24,
+      "pivotY": 24,
+      "size": 30,
+      "yOffset": -4,
+      "markerY": -17,
+      "hover": true
+    },
+    "warden": {
+      "cell": 96,
+      "frames": 6,
+      "fps": 6,
+      "pivotX": 48,
+      "pivotY": 90,
+      "size": 72,
+      "yOffset": 18,
+      "markerY": -34,
+      "hover": false
+    },
+    "overseer": {
+      "cell": 112,
+      "frames": 4,
+      "fps": 7,
+      "pivotX": 56,
+      "pivotY": 56,
+      "size": 84,
+      "yOffset": -8,
+      "markerY": -42,
+      "hover": true
+    }
+  },
+  "source": "Neon Afterlife enemy sprite pack 1.0-alpha",
+  "notes": "Five independently generated source directions; W, SW and NW are mirrored. Visual settings only; all collision sizes remain unchanged."
+}
