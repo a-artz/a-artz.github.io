@@ -25,14 +25,14 @@ for(let fps of [30,60,120]){
   for(let i=1;i<history.length;i++)ok(Math.abs(history[i].t-history[i-1].t-.085)<=dt+1e-7,'sequential burst gap');
  }
  fixture(5,true);let shots=[];for(let i=0;i<10*fps;i++)shots.push(...tick(dt));
- ok(Math.abs(shots.length-10*1.09/.044)<=1,'continuous rate '+fps+': '+shots.length);
- for(let i=1;i<shots.length;i++)ok(shots[i].t-shots[i-1].t<=.044+dt+1e-7,'no volley gap');
+ ok(Math.abs(shots.length-10*1.09/.060)<=1,'continuous rate '+fps+': '+shots.length);
+ for(let i=1;i<shots.length;i++)ok(shots[i].t-shots[i-1].t<=.060+dt+1e-7,'no volley gap');
  ok(shots.every(s=>s.pen===3&&s.d===30),'evolved projectile unchanged');
  g.enemies=[];for(let i=0;i<fps*3;i++)ok(!tick(dt).length,'idle does not fire');
  spawn('punk',{x:0,y:80});let re=tick(dt);ok(re.length===1&&re[0].vy>0,'new target, no idle backlog');
  fixture(5,true);g.items.cap=3;ok(rank('cap')===4,'evolved flux overclock');
  let n=0;for(let i=0;i<fps*10;i++)n+=tick(dt).length;
- ok(Math.abs(n-10*1.36/.044)<=1,'boosted continuous rate '+fps+': '+n);
+ ok(Math.abs(n-10*1.36/.060)<=1,'boosted continuous rate '+fps+': '+n);
  console.log(fps+' FPS: continuous fire and burst tests passed, boosted shots in 10s',n);
 }
 fixture(5);g.items={amp:3};ok(!choices().some(o=>o.kind==='evolution'&&o.id==='pulse'),'old pistol link rejected');
